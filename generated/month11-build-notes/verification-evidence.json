@@ -1,0 +1,34 @@
+{
+  "project": "ticket-notes",
+  "version": "0.9.0",
+  "source_manifest": {
+    "file_count": 4,
+    "sha256": "5f70bf18a08600701644c5d3427b7f32002d95d3a96cc8333c96faf880f903c4"
+  },
+  "environment": {
+    "python_version": "3.14",
+    "build_backend": "example_backend.build",
+    "timestamp_policy": "fixed before real builds"
+  },
+  "artifacts": [
+    {
+      "name": "ticket_notes-0.9.0-py3-none-any.whl",
+      "sha256": "0d9ffb5ecbfa3f1f2b97e207f8057dc98fce678580a98ca8c889c44c2d2e7a11"
+    },
+    {
+      "name": "ticket_notes-0.9.0.tar.gz",
+      "sha256": "50dff6e63816fe3ed2c5f05e03cecd76b31c420d7c92831832e73dd52c301505"
+    }
+  ],
+  "warnings": [
+    "Clean install still needs a separate environment."
+  ],
+  "blockers": [],
+  "remaining_gates": [
+    "independent rebuild",
+    "clean install test",
+    "security review",
+    "release-owner approval",
+    "post-release monitoring"
+  ]
+}

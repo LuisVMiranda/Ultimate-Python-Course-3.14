@@ -1,0 +1,14 @@
+{
+  "notes": [
+    {
+      "project_name": "Fictional Portfolio Review Helper",
+      "status": "needs_revision",
+      "issue_count": 1,
+      "issues": [
+        "Remove private or credential-like details."
+      ]
+    }
+  ],
+  "source": "fictional local architecture explanation practice",
+  "claim_boundary": "practice support only, not production, security, or hiring proof"
+}

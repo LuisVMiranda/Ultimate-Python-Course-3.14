@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "name": "testpypi-rehearsal",
+      "upload_host": "test.pypi.org",
+      "install_host": "test.pypi.org",
+      "environment": "rehearsal",
+      "issues": [],
+      "safe_for_local_dry_run_discussion": true
+    },
+    {
+      "name": "pypi-production",
+      "upload_host": "upload.pypi.org",
+      "install_host": "pypi.org",
+      "environment": "production",
+      "issues": [],
+      "safe_for_local_dry_run_discussion": true
+    }
+  ],
+  "all_targets_clear": true,
+  "network_calls_performed": false
+}

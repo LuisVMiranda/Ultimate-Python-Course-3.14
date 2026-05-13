@@ -1,0 +1,4 @@
+{"level": "INFO", "operation": "checkout", "duration_ms": 120, "fields": {"request_id": "r1"}}
+{"level": "WARNING", "operation": "checkout", "duration_ms": 650, "fields": {"token": "secret"}}
+not json
+{"level": "INFO", "operation": "inventory", "duration_ms": 220, "fields": {"request_id": "r3"}}

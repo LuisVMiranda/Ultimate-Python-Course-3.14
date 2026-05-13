@@ -1,0 +1,12 @@
+{
+  "project_id": "CAP-SEC-1201",
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "FND-001",
+      "severity": "review",
+      "message": "Secret-like text was redacted before reporting.",
+      "evidence_path": "fixtures/sample.log"
+    }
+  ]
+}

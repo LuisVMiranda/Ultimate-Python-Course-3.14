@@ -1,0 +1,1 @@
+[{"resource_id": "vm-001", "kind": "compute", "owner": "platform", "public": false}, {"resource_id": "lb-001", "kind": "load-balancer", "owner": "web", "public": true}]

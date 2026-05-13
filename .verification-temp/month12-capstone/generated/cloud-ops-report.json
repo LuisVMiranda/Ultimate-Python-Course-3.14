@@ -1,0 +1,19 @@
+{
+  "finding_count": 2,
+  "findings": [
+    {
+      "category": "inventory",
+      "evidence": "load-balancer",
+      "message": "public resource needs review",
+      "severity": "medium"
+    },
+    {
+      "category": "health",
+      "evidence": "worker-heartbeat",
+      "message": "health check failed",
+      "severity": "high"
+    }
+  ],
+  "resource_count": 2,
+  "status": "unhealthy"
+}

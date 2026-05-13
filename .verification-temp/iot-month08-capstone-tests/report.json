@@ -1,0 +1,27 @@
+{
+  "cycles": [
+    {
+      "action": "sample",
+      "reason": "sampled simulated sensor pair",
+      "low_battery": false,
+      "next_sample_at": 60.0
+    },
+    {
+      "action": "sample",
+      "reason": "sampled simulated sensor pair",
+      "low_battery": false,
+      "next_sample_at": 90.0
+    },
+    {
+      "action": "sample",
+      "reason": "sampled simulated sensor pair",
+      "low_battery": false,
+      "next_sample_at": 180.0
+    }
+  ],
+  "stored_readings": 5,
+  "average_temperature_celsius": 22.2,
+  "average_battery_volt": 3.5666666666666664,
+  "privacy_note": "Local simulation only; report uses no real device IDs, broker URLs, credentials, serial ports, or exact locations.",
+  "estimate_note": "Duty-cycle behavior is simulated for software design; real battery life requires measurement on real hardware."
+}

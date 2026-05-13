@@ -1,0 +1,20 @@
+{
+  "project_name": "ticket-notes",
+  "project_version": "0.9.0",
+  "requires_python": ">=3.14",
+  "build_backend": "example_backend.build",
+  "build_requires": [
+    "example-backend==1.0.0"
+  ],
+  "python_version": "3.14.3",
+  "python_implementation": "CPython",
+  "python_cache_tag": "cpython-314",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "system": "Windows",
+  "stdlib": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\uv-python\\cpython-3.14-windows-x86_64-none\\Lib",
+  "timestamp_policy": "fixed in release automation before real builds",
+  "package_index_contacted": false,
+  "credential_material_recorded": false,
+  "private_paths_recorded": false
+}

@@ -1,0 +1,16 @@
+{
+  "platform": {
+    "git_available": false,
+    "python_executable_name": "python",
+    "python_version": "3.14.4",
+    "system": "Linux"
+  },
+  "report_schema_version": 1,
+  "workspace": {
+    "markdown_files": 1,
+    "python_files": 1,
+    "scanned_files": 2,
+    "status": "complete",
+    "warning": ""
+  }
+}

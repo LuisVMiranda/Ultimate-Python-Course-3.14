@@ -1,0 +1,43 @@
+{
+  "project": "simulated temperature monitor",
+  "record_count": 3,
+  "statuses": [
+    "cold-alert",
+    "hot-alert",
+    "ok"
+  ],
+  "records": [
+    {
+      "sample": 1,
+      "sensor_name": "sim-temp-analog-01",
+      "raw_count": 155,
+      "voltage": 0.5,
+      "raw_celsius": 0.0,
+      "corrected_celsius": -1.0,
+      "smoothed_celsius": -1.0,
+      "status": "cold-alert"
+    },
+    {
+      "sample": 2,
+      "sensor_name": "sim-temp-analog-01",
+      "raw_count": 217,
+      "voltage": 0.7,
+      "raw_celsius": 20.0,
+      "corrected_celsius": 19.2,
+      "smoothed_celsius": 9.1,
+      "status": "ok"
+    },
+    {
+      "sample": 3,
+      "sensor_name": "sim-temp-analog-01",
+      "raw_count": 279,
+      "voltage": 0.9,
+      "raw_celsius": 40.0,
+      "corrected_celsius": 39.4,
+      "smoothed_celsius": 19.2,
+      "status": "hot-alert"
+    }
+  ],
+  "absolute_paths_included": false,
+  "hardware_required": false
+}

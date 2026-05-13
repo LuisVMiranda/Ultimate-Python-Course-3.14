@@ -1,0 +1,5 @@
+﻿posted_on,category,amount,currency,description
+2026-04-01,Salary,3200.00,USD,Fictional payroll
+2026-04-02,Rent,-1250.00,USD,Fictional rent
+2026-04-03,Groceries,-75.50,USD,Fictional market
+2026-05-01,Rent,-999.00,USD,Wrong month

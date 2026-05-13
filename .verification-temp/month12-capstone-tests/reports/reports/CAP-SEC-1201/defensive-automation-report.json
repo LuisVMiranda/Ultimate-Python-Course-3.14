@@ -1,0 +1,47 @@
+{
+  "project_id": "CAP-SEC-1201",
+  "owner": "learner",
+  "approver": "course-mentor",
+  "record_count": 2,
+  "finding_count": 2,
+  "records": [
+    {
+      "relative_path": "app.log",
+      "size_bytes": 49,
+      "sha256": "c96ad1a1f6619036922af61b1198b8cd05b61320f16bf8cf8475652a3d7001b0",
+      "preview": "user=[EMAIL] token=[REDACTED] status=failed",
+      "flags": [
+        "secret-like-text",
+        "email-like-text"
+      ]
+    },
+    {
+      "relative_path": "notes.txt",
+      "size_bytes": 43,
+      "sha256": "e7e0160cdd5137f093a24bc66be71771f0b735f736291ffb96ed6bce3b7d306c",
+      "preview": "integrity review note for fictional fixture",
+      "flags": []
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "FND-001-S",
+      "category": "secret-review",
+      "severity": "review",
+      "message": "Secret-like text found in redacted preview.",
+      "evidence_path": "app.log"
+    },
+    {
+      "finding_id": "FND-001-P",
+      "category": "privacy-review",
+      "severity": "review",
+      "message": "Email-like text found in redacted preview.",
+      "evidence_path": "app.log"
+    }
+  ],
+  "limitations": [
+    "local fictional fixtures only",
+    "no network scanning",
+    "no credential guessing"
+  ]
+}

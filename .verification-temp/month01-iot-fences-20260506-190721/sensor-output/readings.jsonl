@@ -1,0 +1,2 @@
+{"kind": "temperature", "sample": 1, "sensor_id": "sim-temp-01", "status": "ok", "unit": "C", "value": 22.4}
+{"kind": "temperature", "sample": 2, "sensor_id": "sim-temp-01", "status": "ok", "unit": "C", "value": 31.1}

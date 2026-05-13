@@ -1,0 +1,22 @@
+{
+  "project": "ledger-tools",
+  "intended_version": "1.4.0",
+  "artifact_files": [
+    "ledger_tools-1.4.0-py3-none-any.whl",
+    "ledger_tools-1.4.0.tar.gz"
+  ],
+  "artifact_kinds": [
+    "source-distribution",
+    "wheel"
+  ],
+  "detected_versions": [
+    "1.4.0"
+  ],
+  "previously_released_versions": [
+    "1.2.0",
+    "1.3.0"
+  ],
+  "reviewer": "release-owner",
+  "issues": [],
+  "ready_for_upload_review": true
+}

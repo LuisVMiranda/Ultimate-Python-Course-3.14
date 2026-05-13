@@ -1,0 +1,38 @@
+[
+  {
+    "category": "secrets",
+    "evidence": "line 1: DEPLOY_TOKEN=ab...<redacted>...et",
+    "message": "secret-like key found: DEPLOY_TOKEN",
+    "severity": "high"
+  },
+  {
+    "category": "dependencies",
+    "evidence": "line 2",
+    "message": "unexpected package: helperlib",
+    "severity": "high"
+  },
+  {
+    "category": "dependencies",
+    "evidence": "line 2",
+    "message": "dependency is not pinned: helperlib",
+    "severity": "medium"
+  },
+  {
+    "category": "permissions",
+    "evidence": "actions: *",
+    "message": "wildcard action is too broad",
+    "severity": "high"
+  },
+  {
+    "category": "permissions",
+    "evidence": "resources: *",
+    "message": "resource wildcard needs review",
+    "severity": "medium"
+  },
+  {
+    "category": "evidence",
+    "evidence": "evidence.json",
+    "message": "missing evidence field: review_date",
+    "severity": "low"
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "tool": "fictional-local-resolver",
+  "environment": "python-3.14-training",
+  "lock_file_reviewed": true,
+  "tests_passed": true,
+  "claim": "Lock evidence supports repeatability but does not prove security."
+}

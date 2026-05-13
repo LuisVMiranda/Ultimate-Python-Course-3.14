@@ -1,0 +1,60 @@
+{
+  "package_name": "ledger-tools",
+  "version": "1.4.0",
+  "index_target": "testpypi",
+  "items": [
+    {
+      "name": "package identity",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "Package name and version are recorded."
+    },
+    {
+      "name": "artifact pair",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "Wheel and source distribution are both planned."
+    },
+    {
+      "name": "local tests",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "Local package tests passed."
+    },
+    {
+      "name": "documentation",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "README and release notes were reviewed."
+    },
+    {
+      "name": "artifact inspection",
+      "passed": false,
+      "blocks_publish": true,
+      "detail": "Planned files were inspected before upload."
+    },
+    {
+      "name": "index target",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "Target index is testpypi."
+    },
+    {
+      "name": "release owner",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "Release owner is recorded."
+    },
+    {
+      "name": "private marker scan",
+      "passed": true,
+      "blocks_publish": true,
+      "detail": "No private markers were found in local evidence."
+    }
+  ],
+  "blocking_failures": [
+    "artifact inspection"
+  ],
+  "ready_for_release_owner_decision": false,
+  "live_publish_attempted": false
+}

@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "owner": "R***e",
+    "purpose": "educational fictional portfolio summary",
+    "limitations": "not investment, tax, banking, or financial advice"
+  },
+  "portfolio": {
+    "total_value": "900.00",
+    "allocations": [
+      {
+        "symbol": "PYBK",
+        "asset_class": "Stock",
+        "market_value": "600.00",
+        "weight_percent": "66.67"
+      },
+      {
+        "symbol": "SAFEB",
+        "asset_class": "Bond",
+        "market_value": "200.00",
+        "weight_percent": "22.22"
+      },
+      {
+        "symbol": "CASH",
+        "asset_class": "Cash",
+        "market_value": "100.00",
+        "weight_percent": "11.11"
+      }
+    ],
+    "concentration_flags": [
+      "PYBK is above the 50.00% review threshold"
+    ]
+  },
+  "returns": [
+    {
+      "label": "2026-Q1",
+      "return_percent": "3.75",
+      "benchmark_return_percent": "3.00"
+    },
+    {
+      "label": "2026-Q2",
+      "return_percent": "5.88",
+      "benchmark_return_percent": "4.00"
+    }
+  ],
+  "risk": {
+    "volatility_percent": "1.51",
+    "maximum_drawdown_percent": "0.00",
+    "methodology": "simple educational return, sample volatility, and historical drawdown",
+    "limitations": "fictional historical signals only; not forecasts or advice"
+  }
+}

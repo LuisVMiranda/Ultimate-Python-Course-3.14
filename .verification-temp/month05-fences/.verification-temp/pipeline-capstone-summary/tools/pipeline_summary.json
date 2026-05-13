@@ -1,0 +1,9 @@
+{
+  "project_name": "support-service",
+  "required_gates": [
+    "unit-tests",
+    "workflow-review"
+  ],
+  "triage_doc": "docs\\pipeline-triage.md",
+  "workflow_path": ".github\\workflows\\python-quality.yml"
+}

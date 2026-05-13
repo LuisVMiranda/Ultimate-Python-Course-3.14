@@ -1,0 +1,18 @@
+{
+  "files_checked": 2,
+  "fingerprints": [
+    {
+      "relative_name": "orders.txt",
+      "sha256": "cdddc545dce152073bbc4a417d7fe16b454946e77c8616921a50cea773d349b9",
+      "size_bytes": 16
+    },
+    {
+      "relative_name": "summary.txt",
+      "sha256": "83e24203f3532a5d379e2dfcab2a0bffa0b0d059eddc22ab04155ed229343ef3",
+      "size_bytes": 7
+    }
+  ],
+  "job_name": "backup-fingerprint-check",
+  "review_items": 0,
+  "status": "success"
+}

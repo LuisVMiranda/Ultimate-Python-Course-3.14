@@ -1,0 +1,21 @@
+{
+  "category_expenses": {
+    "Groceries": "75.50",
+    "Rent": "1250.00"
+  },
+  "currency": "USD",
+  "disclaimer": "Educational report only. This is not financial, tax, banking, or investment advice.",
+  "expenses": "1325.50",
+  "income": "3200.00",
+  "net_flow": "1874.50",
+  "period": "2026-04",
+  "record_count": 3,
+  "signals": [
+    {
+      "code": "no_review_signal",
+      "message": "No configured review thresholds were triggered.",
+      "severity": "info"
+    }
+  ],
+  "source_name": "transactions.csv"
+}

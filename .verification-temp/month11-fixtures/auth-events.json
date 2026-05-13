@@ -1,0 +1,16 @@
+[
+  {
+    "username": "learner",
+    "email": "learner@example.test",
+    "event": "login_failed",
+    "source_ip": "203.0.113.10",
+    "note": "token=demo-token-000000"
+  },
+  {
+    "username": "analyst",
+    "email": "analyst@example.test",
+    "event": "login_ok",
+    "source_ip": "203.0.113.11",
+    "note": "routine lab event"
+  }
+]

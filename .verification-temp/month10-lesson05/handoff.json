@@ -1,0 +1,6 @@
+{
+  "incident_id": "IR-2026-0142",
+  "audience": "security-oncall",
+  "summary": "[EMAIL] saw token=[TOKEN] from [PRIVATE-IP].4",
+  "next_step": "Owner review for affected account and token rotation."
+}

@@ -1,0 +1,21 @@
+{
+  "items": [
+    {
+      "backup_sha256": "83e24203f3532a5d379e2dfcab2a0bffa0b0d059eddc22ab04155ed229343ef3",
+      "relative_name": "ready.txt",
+      "size_bytes": 7,
+      "source_sha256": "83e24203f3532a5d379e2dfcab2a0bffa0b0d059eddc22ab04155ed229343ef3",
+      "status": "current"
+    }
+  ],
+  "job_name": "reliable-backup-checker",
+  "manifest_name": "backup-check-manifest.json",
+  "report_name": "backup-check-report.md",
+  "status": "success",
+  "summary": {
+    "checked_files": 1,
+    "current_files": 1,
+    "missing_files": 0,
+    "stale_files": 0
+  }
+}

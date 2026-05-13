@@ -1,0 +1,6 @@
+.verification-temp\month01-finance-fences-20260505\01-money-mental-models-and-finance-safety-01.py
+.verification-temp\month01-finance-fences-20260505\02-decimal-values-and-exact-money-input-01.py
+.verification-temp\month01-finance-fences-20260505\03-rounding-policy-and-budget-percentages-01.py
+.verification-temp\month01-finance-fences-20260505\04-budget-lines-categories-and-validation-01.py
+.verification-temp\month01-finance-fences-20260505\05-privacy-aware-budget-reports-and-tests-01.py
+.verification-temp\month01-finance-fences-20260505\06-budget-calculator-capstone-01.py

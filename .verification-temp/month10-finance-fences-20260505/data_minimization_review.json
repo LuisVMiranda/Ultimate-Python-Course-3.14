@@ -1,0 +1,78 @@
+{
+  "allowed_export_fields": [
+    "month",
+    "category",
+    "amount",
+    "currency"
+  ],
+  "field_inventory": [
+    {
+      "classification": "direct identifier",
+      "exported": false,
+      "field_name": "customer_id"
+    },
+    {
+      "classification": "direct identifier",
+      "exported": false,
+      "field_name": "customer_name"
+    },
+    {
+      "classification": "financial identifier",
+      "exported": false,
+      "field_name": "account_id"
+    },
+    {
+      "classification": "reporting period",
+      "exported": true,
+      "field_name": "month"
+    },
+    {
+      "classification": "derived business label",
+      "exported": true,
+      "field_name": "category"
+    },
+    {
+      "classification": "financial value",
+      "exported": true,
+      "field_name": "amount"
+    },
+    {
+      "classification": "financial value",
+      "exported": true,
+      "field_name": "currency"
+    },
+    {
+      "classification": "sensitive free text",
+      "exported": false,
+      "field_name": "private_note"
+    }
+  ],
+  "notices": [
+    "educational review evidence only",
+    "not legal, tax, banking, investment, or compliance certification advice"
+  ],
+  "purpose": "monthly category reporting for fictional local records",
+  "redacted_sample": [
+    {
+      "account_mask": "****4321",
+      "amount": "82.14",
+      "category": "Groceries",
+      "currency": "USD",
+      "customer_ref": "cust_418fb4af84a7",
+      "month": "2026-04",
+      "private_note": "[redacted]"
+    }
+  ],
+  "retention_plan": {
+    "action": "would_delete",
+    "dataset_name": "fictional_finance_rows.csv",
+    "reason": "created on 2026-01-01 is outside 90-day retention"
+  },
+  "source_file": "fictional_finance_rows.csv",
+  "warnings": [
+    "customer_id is present in source but excluded from export",
+    "customer_name is present in source but excluded from export",
+    "account_id is present in source but excluded from export",
+    "private_note is present in source but excluded from export"
+  ]
+}

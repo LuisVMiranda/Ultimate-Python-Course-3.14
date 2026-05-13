@@ -1,0 +1,28 @@
+{
+  "generated_by": "training-dependency-risk-reporter",
+  "scope_note": "Approved local dependency files only; findings are review prompts, not proof of compromise.",
+  "summary": {
+    "findings": 2,
+    "high": 1,
+    "medium": 1,
+    "low": 0
+  },
+  "findings": [
+    {
+      "label": "direct_reference_review",
+      "package": "internal-client",
+      "severity": "high",
+      "evidence": "source=https://packages.example.invalid/private/internal-client.tar.gz?token=abc",
+      "impact": "Direct source needs approval and integrity evidence.",
+      "next_step": "Confirm private index policy and replace tokenized URL."
+    },
+    {
+      "label": "unpinned_dependency_review",
+      "package": "rich",
+      "severity": "medium",
+      "evidence": "rich has no visible version specifier",
+      "impact": "Install can resolve differently over time.",
+      "next_step": "Confirm lockfile or add a documented version policy."
+    }
+  ]
+}

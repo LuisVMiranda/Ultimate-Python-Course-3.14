@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "account_alias": "dev-platform",
+    "account_id": "***9012",
+    "mode": "dry-run",
+    "region": "us-east-1",
+    "service": "compute"
+  },
+  "plan": [
+    {
+      "action": "update",
+      "deltas": [
+        {
+          "after": "platform",
+          "before": "old",
+          "key": "owner"
+        }
+      ],
+      "resource_id": "vm-1"
+    },
+    {
+      "action": "no-op",
+      "deltas": [],
+      "resource_id": "vm-2"
+    }
+  ],
+  "results": [],
+  "summary": {
+    "applied_updates": 0,
+    "failed": 0,
+    "planned_no_ops": 1,
+    "planned_updates": 1,
+    "skipped": 0
+  }
+}

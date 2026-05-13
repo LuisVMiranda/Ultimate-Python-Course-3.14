@@ -1,0 +1,14 @@
+{
+  "metadata": {
+    "purpose": "educational fictional market data report",
+    "source": "fresh",
+    "provider": "Fictional Market Data Desk",
+    "limitations": "quote observation only; not trading, investment, tax, banking, or financial advice"
+  },
+  "quote": {
+    "symbol": "PYBK",
+    "price": "100.12",
+    "currency": "USD",
+    "as_of": "2026-05-05T12:00:00Z"
+  }
+}

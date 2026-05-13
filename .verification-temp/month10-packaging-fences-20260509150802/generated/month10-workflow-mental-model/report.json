@@ -1,0 +1,52 @@
+{
+  "workflow": [
+    {
+      "stage": "build",
+      "evidence": "wheel and source distribution recorded",
+      "complete": true,
+      "blocks_publish": true
+    },
+    {
+      "stage": "test",
+      "evidence": "unit and CLI checks passed",
+      "complete": true,
+      "blocks_publish": true
+    },
+    {
+      "stage": "inspect",
+      "evidence": "artifact contents reviewed",
+      "complete": true,
+      "blocks_publish": true
+    },
+    {
+      "stage": "dry-run",
+      "evidence": "local checklist generated",
+      "complete": true,
+      "blocks_publish": true
+    },
+    {
+      "stage": "rehearsal",
+      "evidence": "TestPyPI plan documented, no upload performed",
+      "complete": false,
+      "blocks_publish": false
+    },
+    {
+      "stage": "approval",
+      "evidence": "release owner has not approved yet",
+      "complete": false,
+      "blocks_publish": true
+    },
+    {
+      "stage": "publish",
+      "evidence": "production upload intentionally not attempted",
+      "complete": false,
+      "blocks_publish": true
+    }
+  ],
+  "ready_for_real_publish": false,
+  "blocking_gaps": [
+    "approval",
+    "publish"
+  ],
+  "local_only": true
+}

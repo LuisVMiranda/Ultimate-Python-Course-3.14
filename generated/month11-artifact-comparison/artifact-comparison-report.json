@@ -1,0 +1,33 @@
+{
+  "expected": {
+    "ticket_notes-0.9.0-py3-none-any.whl": {
+      "size": 16,
+      "sha256": "1fc0887576752c997a93f67c3018f03de6282b7b2649818cd76686a097c2f0b0"
+    },
+    "ticket_notes-0.9.0.tar.gz": {
+      "size": 17,
+      "sha256": "cc2a2660cec1409895d156149021be76cd7ea78be4fa6511523462dce67fea7c"
+    }
+  },
+  "actual": {
+    "ticket_notes-0.9.0-py3-none-any.whl": {
+      "size": 16,
+      "sha256": "1fc0887576752c997a93f67c3018f03de6282b7b2649818cd76686a097c2f0b0"
+    },
+    "ticket_notes-0.9.0.tar.gz": {
+      "size": 17,
+      "sha256": "cc2a2660cec1409895d156149021be76cd7ea78be4fa6511523462dce67fea7c"
+    }
+  },
+  "comparison": {
+    "missing": [],
+    "unexpected": [],
+    "changed": [],
+    "matching": [
+      "ticket_notes-0.9.0-py3-none-any.whl",
+      "ticket_notes-0.9.0.tar.gz"
+    ],
+    "ready_for_review": true
+  },
+  "live_publish_attempted": false
+}

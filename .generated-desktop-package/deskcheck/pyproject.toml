@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deskcheck"
+version = "0.1.0"
+description = "A package-ready desktop checklist utility"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.gui-scripts]
+deskcheck = "deskcheck.app:main"

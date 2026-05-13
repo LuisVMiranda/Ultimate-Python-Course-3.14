@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "account_alias": "dev-platform",
+    "account_id": "***9012",
+    "page_count": 2,
+    "region": "us-east-1",
+    "resource_count": 2,
+    "scan_complete": true,
+    "service": "compute"
+  },
+  "resources": [
+    {
+      "owner": "unknown",
+      "region": "us-east-1",
+      "resource_id": "vm-1",
+      "service": "compute",
+      "state": "running"
+    },
+    {
+      "owner": "ops",
+      "region": "us-east-1",
+      "resource_id": "vm-2",
+      "service": "compute",
+      "state": "stopped"
+    }
+  ]
+}

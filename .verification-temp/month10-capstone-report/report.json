@@ -1,0 +1,18 @@
+{
+  "note": "local summary only; no absolute source paths stored",
+  "runs": [
+    {
+      "asset_loads": 80,
+      "collisions": 77,
+      "elapsed_ms": 1.249,
+      "label": "baseline"
+    },
+    {
+      "asset_loads": 1,
+      "collisions": 77,
+      "elapsed_ms": 0.359,
+      "label": "optimized"
+    }
+  ],
+  "schema_version": 1
+}

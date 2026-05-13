@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "owner": "R***e",
+    "purpose": "educational fictional change-tracked ledger",
+    "limitations": "tamper-evident only; not legal, tax, banking, accounting, or compliance advice"
+  },
+  "summary": {
+    "event_count": 3,
+    "correction_count": 1,
+    "balances": {
+      "CASH": "100.00",
+      "FEES": "-8.00"
+    },
+    "warnings": []
+  }
+}

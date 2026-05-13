@@ -1,0 +1,12 @@
+{
+  "plans": [
+    {
+      "realm": "Testing and Quality",
+      "status": "ready_for_human_review",
+      "issue_count": 0,
+      "issues": []
+    }
+  ],
+  "source": "fictional local specialization positioning practice",
+  "claim_boundary": "planning support only, not hiring, security, or production proof"
+}

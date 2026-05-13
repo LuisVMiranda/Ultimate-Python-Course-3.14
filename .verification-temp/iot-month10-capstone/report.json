@@ -1,0 +1,25 @@
+{
+  "device_label": "demo-device",
+  "active_config": {
+    "version": 4,
+    "sample_interval_seconds": 120,
+    "max_cached_readings": 500,
+    "report_level": "summary",
+    "allow_actuator_commands": false
+  },
+  "decision_counts": {
+    "applied": 2,
+    "ignored": 2,
+    "rejected": 2
+  },
+  "decision_reasons": [
+    "new config applied",
+    "config is not newer than active config",
+    "sample interval must be between 5 seconds and 1 hour",
+    "package failed integrity check",
+    "new config applied",
+    "no update available"
+  ],
+  "privacy_note": "Local simulation only; no real device IDs, broker URLs, IP addresses, serial ports, exact locations, tokens, or credentials.",
+  "safety_note": "Passing these tests does not approve real hardware, fleet rollout, key management, or actuator behavior."
+}

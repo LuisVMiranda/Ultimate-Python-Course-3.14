@@ -1,0 +1,10 @@
+{
+  "accepted_count": 0,
+  "rejected_count": 1,
+  "timeouts": 1,
+  "accepted": [],
+  "rejection_reasons": [
+    "bad data"
+  ],
+  "privacy_note": "Simulated data only; no real port, username, or device identifier recorded."
+}

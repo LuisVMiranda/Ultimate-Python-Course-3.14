@@ -1,0 +1,4 @@
+{"alert": "none", "corrected_value": 21.9, "kind": "temperature", "raw_value": 22.4, "sample": 1, "sensor_id": "sim-temp-01", "status": "ok", "timestamp": 1778105254.545, "unit": "C"}
+{"alert": "hot-alert", "corrected_value": 30.7, "kind": "temperature", "raw_value": 31.2, "sample": 2, "sensor_id": "sim-temp-01", "status": "ok", "timestamp": 1778105254.545, "unit": "C"}
+{"alert": "cold-alert", "corrected_value": 4.3, "kind": "temperature", "raw_value": 4.8, "sample": 3, "sensor_id": "sim-temp-01", "status": "ok", "timestamp": 1778105254.545, "unit": "C"}
+{"alert": "ignore-invalid-reading", "corrected_value": 85.5, "kind": "temperature", "raw_value": 86.0, "sample": 4, "sensor_id": "sim-temp-01", "status": "raw-out-of-range", "timestamp": 1778105254.545, "unit": "C"}

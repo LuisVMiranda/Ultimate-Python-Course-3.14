@@ -1,0 +1,10 @@
+{
+  "project": "simulated sensor logger",
+  "record_count": 4,
+  "alerts": [
+    "cold-alert",
+    "hot-alert",
+    "ignore-invalid-reading"
+  ],
+  "absolute_paths_included": false
+}

@@ -1,0 +1,1 @@
+{"attempts": 1, "idempotency_key": "demo-temperature-0001", "sampled_at": "2026-05-07T12:00:00Z", "schema_version": 1, "sensor_kind": "temperature", "unit": "celsius", "value": 22.6}

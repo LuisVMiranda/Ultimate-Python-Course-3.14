@@ -1,0 +1,10 @@
+{
+  "name": "Star Orchard",
+  "version": "0.1.0",
+  "artifact": "star-orchard.pyz",
+  "checks": {
+    "has_main": true,
+    "file_count": 1
+  },
+  "absolute_paths_included": false
+}

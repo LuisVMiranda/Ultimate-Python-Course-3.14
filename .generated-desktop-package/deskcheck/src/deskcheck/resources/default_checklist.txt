@@ -1,0 +1,4 @@
+- Review package metadata
+- Run headless smoke checks
+- Confirm GUI launch is explicit
+- Keep private user data out of releases

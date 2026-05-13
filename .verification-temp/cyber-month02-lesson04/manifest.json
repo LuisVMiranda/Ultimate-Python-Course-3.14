@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "relative_path": "app.py",
+      "sha256": "c85ecdebcd185df63f5c68dc814483e58c8dcf40feaa0960df7265f6b2632332",
+      "size_bytes": 16
+    }
+  ],
+  "generated_by": "training-file-integrity-manifest"
+}

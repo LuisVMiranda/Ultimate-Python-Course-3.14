@@ -1,0 +1,18 @@
+{
+  "cards": [
+    {
+      "title": "Fictional invoice total skips discount",
+      "status": "ready",
+      "issue_count": 0,
+      "issues": []
+    },
+    {
+      "title": "Fictional task filter keeps archived items",
+      "status": "ready",
+      "issue_count": 0,
+      "issues": []
+    }
+  ],
+  "source": "fictional local practice data",
+  "claim_boundary": "practice support only, not hiring proof or approval"
+}

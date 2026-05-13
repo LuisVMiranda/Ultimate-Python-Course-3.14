@@ -1,0 +1,20 @@
+{
+  "relay_label": "demo-relay-lab",
+  "final_mode": "safe_off",
+  "decisions": [
+    {
+      "command_id": "demo-command-001",
+      "mode": "simulated_on",
+      "allowed": true,
+      "reason": "simulated activation allowed"
+    },
+    {
+      "command_id": "demo-command-002",
+      "mode": "safe_off",
+      "allowed": true,
+      "reason": "off command accepted"
+    }
+  ],
+  "privacy_note": "Local simulation only; report uses demo labels and omits real equipment, rooms, operators, wiring, and access details.",
+  "hardware_note": "Do not connect this pattern to real actuators without qualified electrical, mechanical, safety, and operational review."
+}

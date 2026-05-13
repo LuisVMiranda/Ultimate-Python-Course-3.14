@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "name": "version",
+      "ok": true
+    }
+  ],
+  "environment": "staging",
+  "evidence_hash": "2f0937cebb9b6dde",
+  "mode": "plan",
+  "problems": [],
+  "rollback_version": "",
+  "service": "orders-api",
+  "status": "planned",
+  "version": "2026.05.04"
+}

@@ -1,0 +1,2 @@
+customer_id,customer_name,account_id,month,category,amount,currency,private_note
+C-1001,Mina Park,ACCT-987654321,2026-04,Groceries,82.14,USD,support call

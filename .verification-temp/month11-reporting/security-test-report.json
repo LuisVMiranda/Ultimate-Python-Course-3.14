@@ -1,0 +1,12 @@
+{
+  "finding_count": 1,
+  "findings": [
+    {
+      "finding_id": "SEC-001",
+      "category": "redaction",
+      "severity": "medium",
+      "evidence": "Report showed token=[REDACTED] and owner [EMAIL]",
+      "next_step": "Confirm report writer redacts token before Markdown output."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "action": "python-version",
+  "status": "ok",
+  "returncode": 0,
+  "stdout_preview": "Python 3.14.4",
+  "stderr_preview": "",
+  "error": ""
+}

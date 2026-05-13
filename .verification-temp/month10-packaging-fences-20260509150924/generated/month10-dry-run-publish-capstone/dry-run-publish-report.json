@@ -1,0 +1,16 @@
+{
+  "metadata_issues": [],
+  "artifact_issues": [],
+  "version_issues": [],
+  "index_issues": [],
+  "policy_issues": [],
+  "approval_issues": [],
+  "privacy_issues": [],
+  "warnings": [
+    "TestPyPI rehearsal still requires separate production approval"
+  ],
+  "blocking_issues": [],
+  "ready_for_release_owner_decision": true,
+  "live_publish_attempted": false,
+  "credential_material_written": false
+}

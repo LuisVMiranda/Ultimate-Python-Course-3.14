@@ -1,0 +1,14 @@
+{
+  "project_id": "CAP-SEC-1201",
+  "owner": "learner",
+  "approver": "course-mentor",
+  "source_root": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month12-capstone-tests\\findings\\fixtures",
+  "report_root": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month12-capstone-tests\\findings\\reports",
+  "categories": [
+    "secret-review",
+    "privacy-review",
+    "integrity-review"
+  ],
+  "max_file_bytes": 20000,
+  "notes": "Authorized local fictional fixture review only."
+}

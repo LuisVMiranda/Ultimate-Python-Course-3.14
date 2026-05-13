@@ -1,0 +1,17 @@
+{
+  "device_label": "demo-device",
+  "location_label": "simulation-zone",
+  "counts": {
+    "accepted": 6,
+    "suspicious": 0,
+    "anomalous": 1,
+    "rejected": 1
+  },
+  "reasons": [
+    "warming up local baseline",
+    "outside local rolling baseline",
+    "outside physical teaching range"
+  ],
+  "privacy_note": "Local simulation only; no real device IDs, exact locations, broker URLs, serial ports, IP addresses, or credentials.",
+  "hardware_note": "Passing this filter does not prove physical wiring, calibration, or actuator safety."
+}

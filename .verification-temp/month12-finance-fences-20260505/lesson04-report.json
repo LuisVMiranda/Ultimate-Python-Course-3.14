@@ -1,0 +1,19 @@
+{
+  "net_total": "1297.65",
+  "privacy_notice": "Report excludes account labels, private notes, and raw transaction rows.",
+  "project_notice": "Educational portfolio evidence only; not financial, legal, tax, banking, or compliance advice.",
+  "reconciliation": {
+    "finding_count": 2,
+    "sample_references": [
+      "invoice-100",
+      "external-999"
+    ],
+    "status_counts": {
+      "amount_mismatch": 1,
+      "missing_ledger": 1
+    }
+  },
+  "schema_version": 1,
+  "source_name": "fictional_ledger.csv",
+  "transaction_count": 4
+}

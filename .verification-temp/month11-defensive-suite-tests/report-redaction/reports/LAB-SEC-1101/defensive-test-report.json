@@ -1,0 +1,16 @@
+{
+  "lab_id": "LAB-SEC-1101",
+  "owner": "appsec-trainee",
+  "approver": "security-lead",
+  "passed": 0,
+  "failed": 1,
+  "findings": [
+    {
+      "check_id": "CHK-RED-999",
+      "category": "redaction",
+      "passed": false,
+      "message": "token=[REDACTED]",
+      "evidence": "[EMAIL] token=[REDACTED]"
+    }
+  ]
+}

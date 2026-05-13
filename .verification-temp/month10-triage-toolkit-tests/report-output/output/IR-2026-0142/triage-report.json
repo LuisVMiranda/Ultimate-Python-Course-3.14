@@ -1,0 +1,19 @@
+{
+  "incident_id": "IR-2026-0142",
+  "requester": "helpdesk",
+  "approver": "security-manager",
+  "record_count": 1,
+  "records": [
+    {
+      "incident_id": "IR-2026-0142",
+      "label": "auth-log",
+      "source_path": "auth.log",
+      "bundle_path": "IR-2026-0142\\bundle\\auth.log",
+      "sha256": "0ded0c2fc8a478a9d247670ffce3dce142f1d2b0d04330197c702c99a585f751",
+      "byte_size": 71,
+      "preview": "[EMAIL] used authorization=[TOKEN] from [PRIVATE-IP] ",
+      "collected_at_utc": "2026-05-05T10:08:06+00:00",
+      "observed_by": "helpdesk"
+    }
+  ]
+}

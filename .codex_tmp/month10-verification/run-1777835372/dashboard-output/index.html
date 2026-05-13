@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Weekly KPI Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 2rem; color: #202124; }
+    .cards { display: flex; gap: 1rem; flex-wrap: wrap; }
+    .card { border: 1px solid #d0d7de; border-radius: 6px; padding: 1rem; min-width: 12rem; }
+    .watch { border-left: 6px solid #b54708; }
+    .ok { border-left: 6px solid #1f7a4d; }
+    table { border-collapse: collapse; margin-top: 1rem; width: 100%; }
+    th, td { border-bottom: 1px solid #d0d7de; padding: .5rem; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>Weekly KPI Dashboard</h1>
+  <p>Data through 2026-04-30.</p>
+  <main class="cards">
+    
+            <section class="card ok">
+              <p>Total visits</p>
+              <strong>12,400</strong>
+            </section>
+            
+
+            <section class="card watch">
+              <p>Signup conversion</p>
+              <strong>7.4%</strong>
+            </section>
+            
+
+            <section class="card ok">
+              <p>Revenue</p>
+              <strong>$42,800</strong>
+            </section>
+            
+  </main>
+  <h2>Channel Summary</h2>
+  <table border="1" class="dataframe summary-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>channel</th>
+      <th>visits</th>
+      <th>conversion</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Search</td>
+      <td>6400</td>
+      <td>8.1%</td>
+    </tr>
+    <tr>
+      <td>Email</td>
+      <td>2600</td>
+      <td>6.9%</td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>

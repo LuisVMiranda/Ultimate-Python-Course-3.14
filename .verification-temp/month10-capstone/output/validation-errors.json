@@ -1,0 +1,6 @@
+{
+  "errors": [
+    "incident-id must start with INC-",
+    "max-bytes must be at least 1024"
+  ]
+}

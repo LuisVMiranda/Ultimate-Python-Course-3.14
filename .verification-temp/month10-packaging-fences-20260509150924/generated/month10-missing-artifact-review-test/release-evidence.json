@@ -1,0 +1,19 @@
+{
+  "artifacts": [
+    "ledger_tools-1.4.0-py3-none-any.whl",
+    "ledger_tools-1.4.0.tar.gz"
+  ],
+  "previously_released_versions": [
+    "1.2.0",
+    "1.3.0"
+  ],
+  "index_target": "testpypi",
+  "tests_passed": true,
+  "documentation_reviewed": true,
+  "artifact_contents_reviewed": false,
+  "release_owner": "packaging-maintainer",
+  "reviewer_count": 2,
+  "trusted_publisher_configured": true,
+  "publish_workflow": "release.yml",
+  "publish_workflow_is_narrow": true
+}

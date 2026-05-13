@@ -1,0 +1,9 @@
+[build-system]
+requires = ["example-backend==1.0.0"]
+build-backend = "example_backend.build"
+
+[project]
+name = "ticket-notes"
+version = "0.9.0"
+requires-python = ">=3.14"
+dependencies = []

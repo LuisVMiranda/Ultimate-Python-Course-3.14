@@ -1,0 +1,29 @@
+{
+  "record_count": 2,
+  "files": [
+    {
+      "name": "office-metrics.xlsx",
+      "sha256": "418c461b37f60229ef9f1b8319e0b5388d8e0fa329b9f6e835cd704d07f39afa",
+      "size_bytes": 4977
+    },
+    {
+      "name": "manager-summary.docx",
+      "sha256": "e58d4a5e0bd587b2c5d9f5b33498309a264e949a9cb884e1c7e9b1ca99fe0ae7",
+      "size_bytes": 35424
+    },
+    {
+      "name": "evidence.pdf",
+      "sha256": "161b3228b335525508e63b5f5655b7ba2f6baa77b3cc38b1582f801e61ec1fbd",
+      "size_bytes": 463,
+      "pdf_pages": 1
+    },
+    {
+      "name": "summary.html",
+      "sha256": "b0684135658d7fd57fef17861064f51e731e35e1e42befb61883177fbd1a4408",
+      "size_bytes": 358
+    }
+  ],
+  "warnings": [
+    "Human review required before external sharing."
+  ]
+}

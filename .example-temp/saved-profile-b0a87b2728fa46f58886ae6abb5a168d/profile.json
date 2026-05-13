@@ -1,0 +1,11 @@
+{
+  "best_score": 500,
+  "display_name": "Player",
+  "highest_level_unlocked": 3,
+  "schema_version": 1,
+  "settings": {
+    "color_mode": "normal",
+    "muted": false,
+    "volume": 7
+  }
+}

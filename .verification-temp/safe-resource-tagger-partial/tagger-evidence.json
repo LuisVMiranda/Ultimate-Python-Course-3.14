@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "account_alias": "dev",
+    "account_id": "***9012",
+    "mode": "apply",
+    "region": "us-east-1",
+    "service": "compute"
+  },
+  "plan": [
+    {
+      "action": "update",
+      "deltas": [
+        {
+          "after": "platform",
+          "before": "old",
+          "key": "owner"
+        }
+      ],
+      "resource_id": "vm-1"
+    },
+    {
+      "action": "update",
+      "deltas": [
+        {
+          "after": "platform",
+          "before": "old",
+          "key": "owner"
+        }
+      ],
+      "resource_id": "vm-2"
+    }
+  ],
+  "results": [
+    {
+      "message": "1 tag changes applied",
+      "resource_id": "vm-1",
+      "status": "updated"
+    },
+    {
+      "message": "resource missing during apply",
+      "resource_id": "vm-2",
+      "status": "failed"
+    }
+  ],
+  "summary": {
+    "applied_updates": 1,
+    "failed": 1,
+    "planned_no_ops": 0,
+    "planned_updates": 2,
+    "skipped": 0
+  }
+}

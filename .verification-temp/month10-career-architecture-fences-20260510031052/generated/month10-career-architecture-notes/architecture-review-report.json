@@ -1,0 +1,12 @@
+{
+  "notes": [
+    {
+      "project_name": "Fictional Portfolio Review Helper",
+      "status": "ready",
+      "issue_count": 0,
+      "issues": []
+    }
+  ],
+  "source": "fictional local architecture explanation practice",
+  "claim_boundary": "practice support only, not production, security, or hiring proof"
+}

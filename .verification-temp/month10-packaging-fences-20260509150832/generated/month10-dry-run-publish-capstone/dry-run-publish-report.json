@@ -1,0 +1,20 @@
+{
+  "metadata_issues": [],
+  "artifact_issues": [
+    "Artifact versions do not match project version"
+  ],
+  "version_issues": [],
+  "index_issues": [],
+  "policy_issues": [],
+  "approval_issues": [],
+  "privacy_issues": [],
+  "warnings": [
+    "TestPyPI rehearsal still requires separate production approval"
+  ],
+  "blocking_issues": [
+    "Artifact versions do not match project version"
+  ],
+  "ready_for_release_owner_decision": false,
+  "live_publish_attempted": false,
+  "credential_material_written": false
+}

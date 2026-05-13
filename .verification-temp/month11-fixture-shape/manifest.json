@@ -1,0 +1,9 @@
+{
+  "version": "2.3.0",
+  "target_model": "sim-sensor-v1",
+  "minimum_python": "3.14",
+  "package_file": "packages/sensor-release.zip",
+  "sha256": "3eb922b4aaace4b88ef8f5129aba0f36f9656708c0717e93a0184c9168a3cdbf",
+  "rollout_percent": 5,
+  "rollback_version": "2.2.1"
+}

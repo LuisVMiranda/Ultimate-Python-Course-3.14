@@ -1,0 +1,9 @@
+{
+  "input_name": "support.csv",
+  "input_sha256": "0d2b3be3b791f331eaaef9a5da1d10532a68315d468928e9c6d57bf74b45f5f6",
+  "output_name": "support-report.md",
+  "row_count": 3,
+  "warnings": [
+    "Small segment(s) need caution: Product"
+  ]
+}

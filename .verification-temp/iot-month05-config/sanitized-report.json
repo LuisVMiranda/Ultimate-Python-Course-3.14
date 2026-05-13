@@ -1,0 +1,16 @@
+{
+  "broker": {
+    "host_label": "training-broker",
+    "port": 8883,
+    "client_id": "sensor-publisher-demo",
+    "use_tls": true,
+    "topic_prefix": "site-a/zone-2"
+  },
+  "omitted": [
+    "username",
+    "password",
+    "certificate_paths",
+    "real_hostname"
+  ],
+  "privacy_note": "This report contains demo configuration only, not broker credentials."
+}

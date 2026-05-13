@@ -1,0 +1,20 @@
+{
+  "metadata": {
+    "account_alias": "dev-platform",
+    "account_id": "***9012",
+    "page_count": 1,
+    "region": "us-east-1",
+    "resource_count": 1,
+    "scan_complete": false,
+    "service": "storage"
+  },
+  "resources": [
+    {
+      "owner": "unknown",
+      "region": "us-east-1",
+      "resource_id": "bucket-1",
+      "service": "storage",
+      "state": "active"
+    }
+  ]
+}

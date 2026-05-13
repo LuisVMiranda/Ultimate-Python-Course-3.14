@@ -1,0 +1,1 @@
+dev-platform storage inventory: 1 resources; complete=False

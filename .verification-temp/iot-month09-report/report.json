@@ -1,0 +1,16 @@
+{
+  "device_label": "demo-device",
+  "location_label": "simulation-zone",
+  "counts": {
+    "accepted": 2,
+    "suspicious": 1,
+    "anomalous": 0,
+    "rejected": 1
+  },
+  "reasons": [
+    "inside normal range",
+    "near upper operating limit",
+    "outside allowed range"
+  ],
+  "privacy_note": "No real device IDs, exact locations, broker URLs, serial ports, IP addresses, or credentials are included."
+}

@@ -1,0 +1,1 @@
+{"owner": "Riley Stone", "account_number": "should-not-appear", "holdings": [{"symbol": "PYBK", "asset_class": "Stock", "quantity": "10", "price": "60.00"}, {"symbol": "SAFEB", "asset_class": "Bond", "quantity": "20", "price": "10.00"}, {"symbol": "CASH", "asset_class": "Cash", "quantity": "100", "price": "1.00"}]}

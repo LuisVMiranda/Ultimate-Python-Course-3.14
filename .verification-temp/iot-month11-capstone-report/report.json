@@ -1,0 +1,29 @@
+{
+  "release": {
+    "version": "2.3.0",
+    "target_model": "sim-sensor-v1",
+    "minimum_python": "3.14",
+    "rollout_percent": 5,
+    "rollback_version": "2.2.1",
+    "safety_review": "simulation-only-no-actuators"
+  },
+  "package": {
+    "ok": true,
+    "reason": "package passed local integrity checks",
+    "actual_sha256_prefix": "396c372ad901",
+    "file_count": 2
+  },
+  "plan": {
+    "approved_for_dry_run": true,
+    "blockers": [],
+    "steps": [
+      "review release 2.3.0 for sim-sensor-v1",
+      "confirm package hash 396c372ad901...",
+      "dry-run first rollout at 5 percent",
+      "keep rollback version 2.2.1 available",
+      "pause before real devices, credentials, networks, actuators, or production installers"
+    ]
+  },
+  "privacy_note": "Local simulation only; no real device IDs, exact locations, hostnames, IP addresses, URLs, access tokens, or credential values.",
+  "safety_note": "This checklist does not install software, approve hardware behavior, manage signatures, or operate a fleet."
+}

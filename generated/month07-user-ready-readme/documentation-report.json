@@ -1,0 +1,15 @@
+{
+  "missing_sections": [],
+  "script_names": [
+    "ledger-tools"
+  ],
+  "documented_commands": [
+    "ledger-tools",
+    "python"
+  ],
+  "unknown_documented_commands": [],
+  "missing_url_keys": [],
+  "unsafe_url_keys": [],
+  "forbidden_markers": [],
+  "ready_for_release_review": true
+}

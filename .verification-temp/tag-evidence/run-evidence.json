@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "account_alias": "dev-platform",
+    "account_id": "***9012",
+    "mode": "dry-run",
+    "region": "us-east-1",
+    "service": "compute"
+  },
+  "next_review": "review evidence and keep with change ticket",
+  "summary": {
+    "applied_updates": 0,
+    "failed": 0,
+    "planned_no_ops": 1,
+    "planned_updates": 2,
+    "skipped": 0
+  }
+}

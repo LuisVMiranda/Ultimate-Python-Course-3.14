@@ -1,0 +1,2 @@
+ERROR checkout failed Authorization: Bearer abc.def
+host=api.internal.example.com password=hunter2

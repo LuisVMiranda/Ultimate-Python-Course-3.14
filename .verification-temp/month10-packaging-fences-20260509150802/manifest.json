@@ -1,0 +1,26 @@
+﻿[
+    {
+        "File":  "01-publishing-workflow-mental-models.md",
+        "Script":  "01-01-publishing-workflow-mental-models.py"
+    },
+    {
+        "File":  "02-testpypi-and-index-boundaries.md",
+        "Script":  "02-02-testpypi-and-index-boundaries.py"
+    },
+    {
+        "File":  "03-artifact-selection-and-version-immutability.md",
+        "Script":  "03-03-artifact-selection-and-version-immutability.py"
+    },
+    {
+        "File":  "04-credentials-trusted-publishing-and-approval-gates.md",
+        "Script":  "04-04-credentials-trusted-publishing-and-approval-gates.py"
+    },
+    {
+        "File":  "05-dry-run-publish-checklists.md",
+        "Script":  "05-05-dry-run-publish-checklists.py"
+    },
+    {
+        "File":  "06-dry-run-publish-checklist-capstone.md",
+        "Script":  "06-06-dry-run-publish-checklist-capstone.py"
+    }
+]

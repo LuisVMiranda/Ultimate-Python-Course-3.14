@@ -1,0 +1,8 @@
+{
+  "sent_count": 2,
+  "buffered_count": 1,
+  "dropped_count": 0,
+  "duplicate_count": 0,
+  "rejection_reasons": [],
+  "privacy_note": "Local simulation only; report omits real device IDs, broker URLs, credentials, and exact locations."
+}

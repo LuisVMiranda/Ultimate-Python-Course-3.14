@@ -1,0 +1,13 @@
+[project]
+name = 'ledger-tools'
+version = '0.7.0'
+requires-python = '>=3.14'
+
+[project.scripts]
+ledger-tools = 'ledger_tools.cli:main'
+
+[project.urls]
+Source = 'https://example.com/ledger-tools/source'
+Documentation = 'https://example.com/ledger-tools/docs'
+Issues = 'https://example.com/ledger-tools/issues'
+Changelog = 'https://example.com/ledger-tools/changelog'

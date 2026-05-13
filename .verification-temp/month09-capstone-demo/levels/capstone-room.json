@@ -1,0 +1,10 @@
+{
+  "name": "capstone-room",
+  "rows": [
+    "#####",
+    "#P.*#",
+    "#..E#",
+    "#####"
+  ],
+  "schema_version": 1
+}

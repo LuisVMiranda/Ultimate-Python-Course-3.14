@@ -1,0 +1,7 @@
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\01-menu-bars-commands-and-keyboard-shortcuts-01.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\02-message-dialogs-and-user-decisions-01.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\03-file-dialogs-and-safe-path-choices-01.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\03-file-dialogs-and-safe-path-choices-02.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\04-json-settings-and-preferences-01.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\05-testing-menu-dialog-and-settings-logic-01.py
+.verification-temp\month05-desktop-gui-fences-20260507-rerun\06-configurable-desktop-tool-capstone-01.py

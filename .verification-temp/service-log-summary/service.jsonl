@@ -1,0 +1,4 @@
+{"level": "INFO", "operation": "checkout", "duration_ms": 120, "message": "ok"}
+{"level": "ERROR", "operation": "checkout", "duration_ms": 650, "message": "gateway timeout"}
+not json
+{"level": "CRITICAL", "operation": "billing", "duration_ms": 900, "message": "dependency down"}

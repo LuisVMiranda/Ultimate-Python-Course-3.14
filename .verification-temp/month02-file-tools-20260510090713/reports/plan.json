@@ -1,0 +1,14 @@
+[
+  {
+    "source": "invoice.pdf",
+    "destination": "C:/Users/Admin/Documents/GitHub/PythonCourse/.verification-temp/month02-file-tools-20260510090713/organized/documents/invoice.pdf",
+    "category": "documents",
+    "reason": ".pdf maps to documents"
+  },
+  {
+    "source": "PHOTO.JPG",
+    "destination": "C:/Users/Admin/Documents/GitHub/PythonCourse/.verification-temp/month02-file-tools-20260510090713/organized/images/PHOTO.JPG",
+    "category": "images",
+    "reason": ".jpg maps to images"
+  }
+]

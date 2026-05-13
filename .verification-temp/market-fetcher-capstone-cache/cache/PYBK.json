@@ -1,0 +1,10 @@
+{
+  "stored_at": "2026-05-05T12:03:00Z",
+  "payload": {
+    "symbol": "PYBK",
+    "price": "99.99",
+    "currency": "USD",
+    "as_of": "2026-05-05T11:59:00Z",
+    "provider": "Fictional Market Data Desk"
+  }
+}

@@ -1,0 +1,5 @@
+sku,name,category,quantity,reorder_level
+LAB-001,Printer labels,Supplies,8,10
+OPS-014,USB-C cable,Equipment,15,5
+LAB-009,Nitrile gloves,Supplies,4,12
+ADM-021,Visitor badges,Front Desk,30,10

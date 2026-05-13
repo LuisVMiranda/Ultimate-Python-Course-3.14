@@ -1,0 +1,12 @@
+{
+  "project_name": "Fictional Learning Log",
+  "ready_for_human_review": true,
+  "blockers": [],
+  "warnings": [],
+  "risk_counts": {
+    "medium": 1,
+    "low": 1
+  },
+  "published": false,
+  "approved": false
+}

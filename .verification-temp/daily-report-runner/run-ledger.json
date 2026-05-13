@@ -1,0 +1,10 @@
+[
+  {
+    "input_fingerprint": "ec7786039ca5e971d622d1532a8aa1f0ad3e0c8781e779a816bff8aa8d5d4466",
+    "job_name": "daily-task-report",
+    "output_name": "2026-05-04-daily-task-report.md",
+    "reason": "report written with rejected events",
+    "run_date": "2026-05-04",
+    "status": "success_with_review"
+  }
+]

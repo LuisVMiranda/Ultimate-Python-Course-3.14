@@ -1,0 +1,11 @@
+{
+  "project": "ledger-tools",
+  "trusted_publisher_configured": true,
+  "workflow_name": "release.yml",
+  "release_owner": "packaging-maintainer",
+  "reviewer_count": 2,
+  "issues": [],
+  "warnings": [],
+  "credential_material_in_report": false,
+  "ready_for_release_owner_review": true
+}

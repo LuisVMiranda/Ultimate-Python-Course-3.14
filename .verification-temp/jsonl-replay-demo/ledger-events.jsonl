@@ -1,0 +1,2 @@
+{"account": "CASH", "amount": "120.00", "event_id": "EVT-0001", "reason": "fictional sale"}
+{"account": "CASH", "amount": "-12.00", "event_id": "EVT-0002", "reason": "fictional fee"}

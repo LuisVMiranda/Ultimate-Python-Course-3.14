@@ -1,0 +1,29 @@
+{
+  "source_distribution": {
+    "artifact": "ticket_notes-0.9.0.tar.gz",
+    "member_count": 4,
+    "members": [
+      "ticket-notes-0.9.0/LICENSE",
+      "ticket-notes-0.9.0/README.md",
+      "ticket-notes-0.9.0/pyproject.toml",
+      "ticket-notes-0.9.0/src/ticket_notes/__init__.py"
+    ],
+    "unsafe_paths": [],
+    "private_markers": [],
+    "review_blocked": false
+  },
+  "wheel": {
+    "artifact": "ticket_notes-0.9.0-py3-none-any.whl",
+    "member_count": 4,
+    "members": [
+      "ticket_notes-0.9.0.dist-info/METADATA",
+      "ticket_notes-0.9.0.dist-info/RECORD",
+      "ticket_notes-0.9.0.dist-info/WHEEL",
+      "ticket_notes/__init__.py"
+    ],
+    "unsafe_paths": [],
+    "private_markers": [],
+    "review_blocked": false
+  },
+  "archives_extracted_to_install_location": false
+}

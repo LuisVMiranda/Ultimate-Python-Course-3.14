@@ -1,0 +1,10 @@
+{
+  "contract_version": "portfolio-analysis-v1",
+  "evidence_file": "evidence.json",
+  "limitation": "Synthetic one-row demo only; real analysis needs larger aggregate evidence.",
+  "publishable": true,
+  "report_file": "portfolio-report.md",
+  "source_file": "accounts.csv",
+  "source_rows": 1,
+  "source_sha256": "510d8e9fa6ac76cdf49da0e6d4611dd62d4557e932ae8990a1c1161ed64c21ca"
+}

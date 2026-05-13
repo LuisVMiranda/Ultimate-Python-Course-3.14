@@ -1,0 +1,3 @@
+timestamp,source,note_type,summary
+2026-05-05T10:04:00Z,auth.log,fact,Multiple failed logins observed
+2026-05-05T10:02:00Z,ticket.md,fact,User reported unexpected prompt

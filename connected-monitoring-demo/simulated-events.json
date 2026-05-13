@@ -1,0 +1,35 @@
+[
+  {
+    "device_label": "greenhouse-a",
+    "timestamp": 100.0,
+    "temperature": 22.5,
+    "unit": "C",
+    "battery_percent": 91
+  },
+  {
+    "device_label": "freezer-demo",
+    "timestamp": 55.0,
+    "temperature": 40.0,
+    "unit": "F",
+    "battery_percent": 80
+  },
+  {
+    "device_label": "pump-demo",
+    "timestamp": 98.0,
+    "temperature": 21.0,
+    "unit": "C",
+    "battery_percent": 12
+  },
+  {
+    "device_label": "room-104",
+    "timestamp": 99.0,
+    "temperature": 20.0,
+    "unit": "C"
+  },
+  {
+    "device_label": "greenhouse-b",
+    "timestamp": 97.0,
+    "temperature": 91.0,
+    "unit": "C"
+  }
+]

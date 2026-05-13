@@ -1,0 +1,28 @@
+[
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\01_01-processes-vs-threads-for-cpu-work_fence1.py",
+    "args": []
+  },
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\02_02-start-methods-importable-main-and-pickling_fence1.py",
+    "args": []
+  },
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\03_03-process-pool-executor-basics_fence1.py",
+    "args": []
+  },
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\04_04-worker-counts-chunks-and-overhead_fence1.py",
+    "args": []
+  },
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\05_05-sharing-less-and-reporting-results_fence1.py",
+    "args": []
+  },
+  {
+    "script": "C:\\Users\\Admin\\Documents\\GitHub\\PythonCourse\\.verification-temp\\month06-performance-fences-20260508-221039\\06_06-cpu-worker-pool-capstone_fence1.py",
+    "args": [
+      "--test"
+    ]
+  }
+]

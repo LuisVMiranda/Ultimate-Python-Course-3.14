@@ -1,0 +1,14 @@
+[
+  {
+    "path": "pyproject.toml",
+    "sha256": "8034b6c793dfc2ea321d1cdb1dff6d45ed76c40f7600fae361f2a2c3edfb03db"
+  },
+  {
+    "path": "src/receipt_checker/__init__.py",
+    "sha256": "40560dcef870c020f0118f75bd945485b8334c8676c9628104bdcd84b268c74a"
+  },
+  {
+    "path": "src/receipt_checker/totals.py",
+    "sha256": "10329755dd14b8294d272da255f2271d27a5cead460f9d1fa2905897012b382a"
+  }
+]

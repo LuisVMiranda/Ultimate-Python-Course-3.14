@@ -1,0 +1,8 @@
+{
+  "accepted_count": 1,
+  "rejected_count": 0,
+  "queued_count": 0,
+  "dropped_count": 0,
+  "rejection_reasons": [],
+  "privacy_note": "Simulated MQTT only; no broker host, username, password, or real device ID recorded."
+}

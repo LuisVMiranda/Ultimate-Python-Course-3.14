@@ -1,0 +1,33 @@
+{
+  "metadata": {
+    "purpose": "educational fictional expense trend report",
+    "limitations": "observations only; not financial, tax, banking, or investment advice",
+    "privacy_note": "raw descriptions and account-like details are excluded"
+  },
+  "months": [
+    {
+      "month": "2026-01",
+      "total": "100.00",
+      "categories": {
+        "utilities": "100.00"
+      },
+      "trend_signal": "not enough history"
+    },
+    {
+      "month": "2026-02",
+      "total": "120.00",
+      "categories": {
+        "utilities": "120.00"
+      },
+      "trend_signal": "not enough history"
+    },
+    {
+      "month": "2026-03",
+      "total": "140.00",
+      "categories": {
+        "utilities": "140.00"
+      },
+      "trend_signal": "above moving average"
+    }
+  ]
+}

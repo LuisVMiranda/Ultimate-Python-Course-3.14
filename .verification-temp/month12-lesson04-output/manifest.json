@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "name": "cloud-ops-report.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+    },
+    {
+      "name": "cloud-ops-report.md",
+      "sha256": "968b9e812db68d071365d26784848ad32c0f6adf2bf46180901e1d3e5d6c967d"
+    },
+    {
+      "name": "sanitized-run.log",
+      "sha256": "8850b56b2ffaffc5aa19cba8cc01e4c704d706bf84ebc4447698844eb8374176"
+    }
+  ]
+}

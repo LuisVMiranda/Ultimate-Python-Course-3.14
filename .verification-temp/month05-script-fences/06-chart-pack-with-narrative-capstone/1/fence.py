@@ -1,0 +1,177 @@
+from pathlib import Path
+import shutil
+import unittest
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import pandas as pd
+
+
+SALES = pd.DataFrame(
+    [
+        {"month": "2026-01", "region": "North", "channel": "Search", "revenue": 1200.00, "orders": 18},
+        {"month": "2026-01", "region": "South", "channel": "Email", "revenue": 950.00, "orders": 14},
+        {"month": "2026-02", "region": "North", "channel": "Search", "revenue": 1325.00, "orders": 20},
+        {"month": "2026-02", "region": "West", "channel": "Partner", "revenue": 640.00, "orders": 9},
+        {"month": "2026-03", "region": "South", "channel": "Email", "revenue": 1175.00, "orders": 16},
+        {"month": "2026-03", "region": "West", "channel": "Partner", "revenue": 700.00, "orders": 11},
+    ]
+)
+
+SUPPORT = pd.DataFrame(
+    [
+        {"plan": "Starter", "response_minutes": 45},
+        {"plan": "Starter", "response_minutes": 30},
+        {"plan": "Starter", "response_minutes": 90},
+        {"plan": "Pro", "response_minutes": 12},
+        {"plan": "Pro", "response_minutes": 18},
+        {"plan": "Pro", "response_minutes": 22},
+        {"plan": "Enterprise", "response_minutes": 8},
+        {"plan": "Enterprise", "response_minutes": 7},
+    ]
+)
+
+
+def require_columns(frame: pd.DataFrame, required: set[str], name: str) -> None:
+    missing = required.difference(frame.columns)
+    if missing:
+        raise ValueError(f"{name} missing columns: {sorted(missing)}")
+
+
+def prepare_sales(sales: pd.DataFrame) -> pd.DataFrame:
+    require_columns(sales, {"month", "region", "channel", "revenue", "orders"}, "sales")
+    data = sales.copy()
+    data["period"] = pd.to_datetime(data["month"], format="%Y-%m", errors="raise")
+    data["revenue"] = pd.to_numeric(data["revenue"], errors="raise")
+    data["orders"] = pd.to_numeric(data["orders"], errors="raise")
+    if (data[["revenue", "orders"]] < 0).any().any():
+        raise ValueError("Sales metrics cannot be negative.")
+    return data
+
+
+def prepare_support(support: pd.DataFrame, minimum_group_size: int = 3) -> pd.DataFrame:
+    require_columns(support, {"plan", "response_minutes"}, "support")
+    data = support.copy()
+    data["response_minutes"] = pd.to_numeric(data["response_minutes"], errors="raise")
+    if (data["response_minutes"] < 0).any():
+        raise ValueError("Response minutes cannot be negative.")
+    counts = data["plan"].value_counts()
+    safe_plans = counts.loc[counts >= minimum_group_size].index
+    return data.loc[data["plan"].isin(safe_plans)].copy()
+
+
+def save_revenue_by_region(sales: pd.DataFrame, output_path: Path) -> dict[str, object]:
+    summary = (
+        sales.groupby("region", as_index=False)
+        .agg(revenue=("revenue", "sum"), orders=("orders", "sum"))
+        .sort_values("revenue", ascending=False)
+    )
+    fig, ax = plt.subplots(figsize=(7, 4))
+    ax.bar(summary["region"], summary["revenue"], color="#4C78A8")
+    ax.set_title("Revenue by Region")
+    ax.set_xlabel("Region")
+    ax.set_ylabel("Revenue (USD)")
+    ax.grid(axis="y", alpha=0.25)
+    fig.tight_layout()
+    fig.savefig(output_path, dpi=140)
+    plt.close(fig)
+    return {"file": str(output_path), "metric": "Total revenue by region", "rows": int(len(summary))}
+
+
+def save_monthly_revenue(sales: pd.DataFrame, output_path: Path) -> dict[str, object]:
+    trend = sales.groupby("period", as_index=False).agg(revenue=("revenue", "sum")).sort_values("period")
+    fig, ax = plt.subplots(figsize=(7, 4))
+    ax.plot(trend["period"], trend["revenue"], marker="o", color="#2F855A")
+    ax.set_title("Monthly Revenue Trend")
+    ax.set_xlabel("Month")
+    ax.set_ylabel("Revenue (USD)")
+    ax.grid(alpha=0.25)
+    fig.autofmt_xdate()
+    fig.tight_layout()
+    fig.savefig(output_path, dpi=140)
+    plt.close(fig)
+    return {"file": str(output_path), "metric": "Monthly total revenue", "rows": int(len(trend))}
+
+
+def save_support_distribution(support: pd.DataFrame, output_path: Path) -> dict[str, object]:
+    if support.empty:
+        raise ValueError("No support groups meet the reporting threshold.")
+    fig, ax = plt.subplots(figsize=(7, 4))
+    support.boxplot(column="response_minutes", by="plan", ax=ax)
+    ax.set_title("Support Response Time Spread")
+    ax.set_xlabel("Plan")
+    ax.set_ylabel("Response minutes")
+    fig.suptitle("")
+    fig.tight_layout()
+    fig.savefig(output_path, dpi=140)
+    plt.close(fig)
+    return {
+        "file": str(output_path),
+        "metric": "Response minutes by plan",
+        "caveat": "Plans with fewer than 3 tickets are suppressed.",
+    }
+
+
+def build_chart_pack(sales: pd.DataFrame, support: pd.DataFrame, output_dir: Path) -> dict[str, object]:
+    output_dir.mkdir(parents=True, exist_ok=True)
+    clean_sales = prepare_sales(sales)
+    clean_support = prepare_support(support)
+
+    charts = [
+        save_revenue_by_region(clean_sales, output_dir / "revenue_by_region.png"),
+        save_monthly_revenue(clean_sales, output_dir / "monthly_revenue.png"),
+        save_support_distribution(clean_support, output_dir / "support_response_spread.png"),
+    ]
+
+    total_revenue = float(clean_sales["revenue"].sum())
+    top_region = (
+        clean_sales.groupby("region")["revenue"]
+        .sum()
+        .sort_values(ascending=False)
+        .index[0]
+    )
+
+    narrative = [
+        f"Total reviewed revenue is ${total_revenue:,.2f}.",
+        f"{top_region} is the highest-revenue region in this sample.",
+        "Support response spread excludes plans with fewer than 3 tickets.",
+        "No customer names, emails, or ticket text are included in public outputs.",
+    ]
+    return {
+        "charts": charts,
+        "narrative": narrative,
+        "privacy_note": "Synthetic public chart pack; private identifiers excluded.",
+    }
+
+
+class ChartPackTests(unittest.TestCase):
+    def setUp(self) -> None:
+        self.output_dir = Path(".verification-temp/chart-pack")
+        if self.output_dir.exists():
+            shutil.rmtree(self.output_dir)
+
+    def tearDown(self) -> None:
+        if self.output_dir.exists():
+            shutil.rmtree(self.output_dir)
+
+    def test_chart_pack_saves_three_files(self) -> None:
+        pack = build_chart_pack(SALES, SUPPORT, self.output_dir)
+        self.assertEqual(len(pack["charts"]), 3)
+        for chart in pack["charts"]:
+            self.assertTrue(Path(chart["file"]).exists())
+
+    def test_chart_pack_rejects_missing_columns(self) -> None:
+        broken_sales = SALES.drop(columns=["revenue"])
+        with self.assertRaises(ValueError):
+            build_chart_pack(broken_sales, SUPPORT, self.output_dir)
+
+    def test_public_narrative_excludes_private_identifiers(self) -> None:
+        pack = build_chart_pack(SALES, SUPPORT, self.output_dir)
+        text = " ".join(pack["narrative"])
+        self.assertNotIn("@", text)
+        self.assertIn("private identifiers excluded", pack["privacy_note"])
+
+
+if __name__ == "__main__":
+    unittest.main()

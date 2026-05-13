@@ -1,0 +1,13 @@
+{
+  "findings": [
+    {
+      "message": "file differs from baseline",
+      "relative_path": "app.py",
+      "status": "changed"
+    }
+  ],
+  "note": "Changed files require authorized human review before conclusions.",
+  "summary": {
+    "changed": 1
+  }
+}

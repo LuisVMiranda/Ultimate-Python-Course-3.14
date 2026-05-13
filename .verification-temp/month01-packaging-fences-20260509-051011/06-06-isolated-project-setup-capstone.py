@@ -1,0 +1,196 @@
+﻿from __future__ import annotations
+
+import argparse
+import json
+import re
+import unittest
+from dataclasses import asdict, dataclass
+from pathlib import Path
+
+
+GENERATED_ROOT = Path("generated/month01-packaging-setup")
+PROJECT_NAME_PATTERN = re.compile(r"^[a-z][a-z0-9_]{2,40}$")
+RISKY_REQUIREMENT_FRAGMENTS = ("http://", "https://", "file:", "${", "%", "\\Users\\", "/home/", "token", "password")
+
+
+@dataclass(frozen=True)
+class SetupPlan:
+    project_name: str
+    python_version: str
+    requirements: tuple[str, ...]
+    create_environment_command: str
+    install_command: str
+    verify_command: str
+    safety_notes: tuple[str, ...]
+
+
+def validate_project_name(project_name: str) -> str:
+    if not PROJECT_NAME_PATTERN.fullmatch(project_name):
+        raise ValueError("project_name must be lowercase snake_case and start with a letter")
+    return project_name
+
+
+def safe_output_dir(project_name: str) -> Path:
+    validate_project_name(project_name)
+    root = GENERATED_ROOT.resolve()
+    output_dir = (GENERATED_ROOT / project_name).resolve()
+    if output_dir != root and root not in output_dir.parents:
+        raise ValueError("output directory must stay under generated/month01-packaging-setup")
+    return output_dir
+
+
+def clean_requirements(text: str) -> tuple[str, ...]:
+    requirements: list[str] = []
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        lowered = line.lower()
+        if any(fragment.lower() in lowered for fragment in RISKY_REQUIREMENT_FRAGMENTS):
+            raise ValueError(f"unsafe requirement line: {line}")
+        if line.startswith(("-r ", "--requirement", "-c ", "--constraint", "-e ", "--editable")):
+            raise ValueError("advanced requirement indirection is outside this beginner capstone")
+        requirements.append(line)
+    if not requirements:
+        raise ValueError("at least one direct requirement is needed")
+    return tuple(requirements)
+
+
+def build_setup_plan(project_name: str, requirements_text: str) -> SetupPlan:
+    safe_name = validate_project_name(project_name)
+    requirements = clean_requirements(requirements_text)
+    return SetupPlan(
+        project_name=safe_name,
+        python_version="Python 3.14",
+        requirements=requirements,
+        create_environment_command="py -3.14 -m venv .venv",
+        install_command="python -m pip install -r requirements.txt",
+        verify_command="python -c \"import sys; print(sys.executable)\"",
+        safety_notes=(
+            "Keep .venv out of source control.",
+            "Run install commands only after reviewing requirements.txt.",
+            "Do not store secrets, private package indexes, or local user paths in setup files.",
+        ),
+    )
+
+
+def render_setup_markdown(plan: SetupPlan) -> str:
+    requirement_lines = "\n".join(f"- `{requirement}`" for requirement in plan.requirements)
+    safety_lines = "\n".join(f"- {note}" for note in plan.safety_notes)
+    return f"""# Setup: {plan.project_name}
+
+## Python Version
+
+Use {plan.python_version}.
+
+## Create The Environment
+
+~~~powershell
+{plan.create_environment_command}
+~~~
+
+## Install Dependencies
+
+Review `requirements.txt`, then run:
+
+~~~powershell
+{plan.install_command}
+~~~
+
+## Verify The Interpreter
+
+~~~powershell
+{plan.verify_command}
+~~~
+
+## Direct Requirements
+
+{requirement_lines}
+
+## Safety Notes
+
+{safety_lines}
+"""
+
+
+def write_scaffold(plan: SetupPlan) -> Path:
+    output_dir = safe_output_dir(plan.project_name)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    (output_dir / ".gitignore").write_text(".venv/\n__pycache__/\n*.pyc\n", encoding="utf-8")
+    (output_dir / "requirements.txt").write_text("\n".join(plan.requirements) + "\n", encoding="utf-8")
+    (output_dir / "SETUP.md").write_text(render_setup_markdown(plan), encoding="utf-8")
+    (output_dir / "setup-check.json").write_text(json.dumps(asdict(plan), indent=2), encoding="utf-8")
+    return output_dir
+
+
+def run_demo(project_name: str) -> Path:
+    requirements_text = """
+    rich>=13,<14
+    requests>=2.32,<3
+    """
+    plan = build_setup_plan(project_name, requirements_text)
+    return write_scaffold(plan)
+
+
+class SetupCapstoneTests(unittest.TestCase):
+    def test_rejects_unsafe_project_name(self) -> None:
+        with self.assertRaises(ValueError):
+            validate_project_name("../escape")
+
+    def test_cleans_requirement_text(self) -> None:
+        text = """
+        # direct dependencies
+        rich>=13,<14
+        requests>=2.32,<3
+        """
+        self.assertEqual(clean_requirements(text), ("rich>=13,<14", "requests>=2.32,<3"))
+
+    def test_rejects_private_requirement_url(self) -> None:
+        with self.assertRaises(ValueError):
+            clean_requirements("tool @ https://token@example.invalid/private.whl")
+
+    def test_build_setup_plan_contains_safe_commands(self) -> None:
+        plan = build_setup_plan("text_reporter_setup", "rich>=13,<14")
+        self.assertIn("venv", plan.create_environment_command)
+        self.assertEqual(plan.install_command, "python -m pip install -r requirements.txt")
+
+    def test_safe_output_dir_stays_under_generated_root(self) -> None:
+        output_dir = safe_output_dir("text_reporter_setup")
+        self.assertIn("generated", output_dir.parts)
+        self.assertEqual(output_dir.name, "text_reporter_setup")
+
+    def test_render_setup_markdown_mentions_requirements_review(self) -> None:
+        plan = build_setup_plan("text_reporter_setup", "rich>=13,<14")
+        rendered = render_setup_markdown(plan)
+        self.assertIn("Review `requirements.txt`", rendered)
+        self.assertIn("Keep .venv out of source control.", rendered)
+
+    def test_write_scaffold_creates_expected_files(self) -> None:
+        plan = build_setup_plan("text_reporter_setup", "rich>=13,<14")
+        output_dir = write_scaffold(plan)
+        self.assertTrue((output_dir / ".gitignore").exists())
+        self.assertTrue((output_dir / "requirements.txt").exists())
+        self.assertTrue((output_dir / "SETUP.md").exists())
+        self.assertTrue((output_dir / "setup-check.json").exists())
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Create a local isolated-project setup scaffold.")
+    parser.add_argument("--project-name", default="text_reporter_setup")
+    parser.add_argument("--test", action="store_true", help="run deterministic capstone tests")
+    return parser.parse_args()
+
+
+def main() -> None:
+    args = parse_args()
+    if args.test:
+        program = unittest.main(argv=["isolated-project-setup-tests"], exit=False)
+        if not program.result.wasSuccessful():
+            raise SystemExit(1)
+        return
+    output_dir = run_demo(args.project_name)
+    print(f"Wrote setup scaffold to {output_dir}")
+
+
+if __name__ == "__main__":
+    main()

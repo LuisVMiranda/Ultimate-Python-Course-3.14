@@ -1,0 +1,27 @@
+{
+  "error_count": 0,
+  "error_rate": 0.0,
+  "malformed_log_lines": [
+    3
+  ],
+  "p95_latency_ms": 650,
+  "probe_results": [
+    {
+      "message": "",
+      "name": "database",
+      "status": "degraded"
+    },
+    {
+      "message": "",
+      "name": "process",
+      "status": "ok"
+    }
+  ],
+  "reasons": [
+    "some log lines could not be parsed",
+    "database probe degraded"
+  ],
+  "request_count": 3,
+  "service": "orders-api",
+  "status": "degraded"
+}

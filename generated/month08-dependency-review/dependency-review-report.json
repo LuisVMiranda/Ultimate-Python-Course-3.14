@@ -1,0 +1,13 @@
+{
+  "missing_python_requirement": false,
+  "runtime_dependencies_without_bounds": [],
+  "runtime_dependencies_without_purpose": [],
+  "empty_extras": [],
+  "missing_extra_purposes": [],
+  "duplicate_group_names": [],
+  "invalid_group_items": [],
+  "missing_lock_evidence": false,
+  "overclaimed_lock_evidence": false,
+  "forbidden_markers": [],
+  "ready_for_release_review": true
+}

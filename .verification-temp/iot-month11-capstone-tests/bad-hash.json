@@ -1,0 +1,10 @@
+{
+  "version": "2.3.0",
+  "target_model": "sim-sensor-v1",
+  "minimum_python": "3.14",
+  "package_file": "packages/sensor-release.zip",
+  "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "rollout_percent": 5,
+  "rollback_version": "2.2.1",
+  "safety_review": "simulation-only-no-actuators"
+}

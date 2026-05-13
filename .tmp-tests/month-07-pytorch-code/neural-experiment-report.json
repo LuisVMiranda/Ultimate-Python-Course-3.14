@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "project": "small-neural-ticket-escalation-experiment",
+    "seed": 7,
+    "epochs": 120,
+    "learning_rate": 0.35,
+    "threshold": 0.5
+  },
+  "feature_names": [
+    "message_words_scaled",
+    "account_age_scaled",
+    "previous_tickets_scaled"
+  ],
+  "split": {
+    "training_rows": 8,
+    "validation_rows": 2,
+    "policy": "fixed toy split for teaching only"
+  },
+  "metrics": {
+    "validation_loss": 0.1657,
+    "accuracy": 1.0,
+    "average_probability": 0.6407
+  },
+  "loss": {
+    "first": 0.7026,
+    "last": 0.0721,
+    "checkpoints": [
+      0.7026,
+      0.5207,
+      0.2492,
+      0.1219
+    ]
+  },
+  "privacy_policy": "Synthetic numeric features only; no raw messages, names, emails, or ticket IDs.",
+  "limitations": [
+    "Dataset is too small for production claims.",
+    "Validation set has only two rows.",
+    "No monitoring, calibration, fairness review, or deployment plan is included."
+  ],
+  "recommendation": "portfolio_learning_artifact_not_production_ready"
+}

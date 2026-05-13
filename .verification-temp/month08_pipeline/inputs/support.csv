@@ -1,0 +1,4 @@
+ticket_id,team,priority,status,reply_hours
+1,Billing,Urgent,open,2.5
+2,Billing,Normal,closed,4.0
+3,Product,Urgent,open,8.0
